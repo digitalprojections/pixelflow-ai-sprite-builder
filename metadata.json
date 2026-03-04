@@ -1,0 +1,5 @@
+{
+  "name": "PixelFlow AI Sprite Builder",
+  "description": "A high-performance pixel art editor with Gemini-powered animation interpolation. Create 8x8 or 16x16 sprites and use AI to generate intermediate frames for smooth transitions.",
+  "requestFramePermissions": []
+}
